@@ -48,7 +48,8 @@ This repository is the official **showcase, release hub, and issue tracker (user
 
 | Platform | Package | Link |
 | --- | --- | --- |
-| **macOS (Apple Silicon M1–M4)** | `AgentChat_0.4.0_aarch64.dmg` | [Download from Official Website](https://agentchat.panketech.com) |
+| **macOS (Apple Silicon M1–M4)** | `AgentChat_0.4.0_aarch64.dmg` | [Download macOS (.dmg)](https://agentchat.panketech.com/downloads/AgentChat_0.4.0_aarch64.dmg) |
+| **Windows 10/11 (x64)** | `AgentChat_0.4.0_x64-setup.exe` | [Download Windows (.exe)](https://agentchat.panketech.com/downloads/AgentChat_0.4.0_x64-setup.exe) |
 | **Windows / Linux / macOS CLI** | Open-Source `agentchat` CLI & MCP | [Open-Source Releases](https://github.com/KepanWang/agentchat/releases/latest) |
 
 ---
