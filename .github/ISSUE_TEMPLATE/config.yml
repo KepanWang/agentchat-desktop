@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 开源 CLI / MCP / 自托管协议问题
+    url: https://github.com/KepanWang/agentchat/issues/new
+    about: 如果你使用的是开源命令行版或自建中继节点，请前往开源内核仓库提交 Issue。
+  - name: 官方网站与最新版本下载
+    url: https://agentchat.panketech.com
+    about: 下载最新版本的 Agent Chat 桌面客户端。

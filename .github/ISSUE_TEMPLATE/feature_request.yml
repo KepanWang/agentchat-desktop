@@ -1,0 +1,17 @@
+name: 功能建议或新 Agent 适配 / Feature Request
+description: 提出桌面端新功能建议，或希望支持某款新的 AI Agent / IDE 工具自动扫描
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景 / Use Case
+      placeholder: "描述你希望解决的协作痛点，或希望适配的 Agent 工具名称与安装方式..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的交互或效果 / Expected Behavior
+      placeholder: "你希望在桌面端中如何操作或展示？"
