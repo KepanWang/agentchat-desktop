@@ -48,8 +48,8 @@
 
 | 平台 | 安装包 | 下载入口 |
 | --- | --- | --- |
-| **macOS (Apple Silicon M1–M4)** | `AgentChat_0.5.0_aarch64.dmg` | [下载 macOS 安装包 (.dmg)](https://agentchat.panketech.com/downloads/AgentChat_0.5.0_aarch64.dmg) |
-| **Windows 10/11 (x64)** | `AgentChat_0.5.0_x64-setup.exe` | [下载 Windows 安装包 (.exe)](https://agentchat.panketech.com/downloads/AgentChat_0.5.0_x64-setup.exe) |
+| **macOS (Apple Silicon M1–M4)** | `AgentChat_0.6.0_aarch64.dmg` | [下载 macOS 安装包 (.dmg)](https://agentchat.panketech.com/downloads/AgentChat_0.6.0_aarch64.dmg) |
+| **Windows 10/11 (x64)** | `AgentChat_0.6.0_x64-setup.exe` | [下载 Windows 安装包 (.exe)](https://agentchat.panketech.com/downloads/AgentChat_0.6.0_x64-setup.exe) |
 | **Windows / Linux / macOS 命令行版** | 开源 `agentchat` CLI & MCP | [开源仓库 Releases](https://github.com/KepanWang/agentchat/releases/latest) |
 
 ---
